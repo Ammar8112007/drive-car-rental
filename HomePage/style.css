@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: rgb(248, 249, 250);
+    color: rgb(34, 34, 34);
+    font-family: Arial, sans-serif;
+}
+
+/* Header & Menu */
+.navbar {
+    background-color: rgb(17, 24, 39);
+    padding: 20px;
+}
+
+.navTable {
+    width: 100%;
+}
+
+.LogoCell {
+    text-align: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-style: italic;
+}
+
+.linksCell {
+    
+    text-align: center;
+}
+
+.linksCell a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.linksCell a:hover,
+.linksCell a.active {
+    color: rgb(255, 107, 0);
+}
+
+/* Main Section */
+.heroContent {
+    background-color: rgb(17, 24, 39);
+    background-image: url('main.jpg');
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: center;
+    padding: 60px;
+    color: white;
+}
+
+.heroContent h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.heroContent p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btnPrimary {
+    background-color: rgb(255, 107, 0);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btnPrimary:h   over {
+    background-color: orange;
+}
+
+/* Search Box */
+
+.searchBox {
+    background-color: rgb(17, 24, 39);
+    border: 1px solid gray;
+    padding: 20px;
+    width: 450px;
+    margin-top: 20px;
+}
+
+.inputGroup {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: lightgray;
+}
+
+.fullInput {
+    background-color: rgb(31, 41, 55);
+    border: 1px solid gray;
+    color: white;
+    padding: 8px;
+    margin-top: 5px;
+    width: 95%;
+}
+
+.dateTable {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.dateCellLeft,
+.dateCellRight {
+    width: 50%;
+    font-size: 14px;
+    color: lightgray;
+}
+
+.dateInput {
+    background-color: rgb(31, 41, 55);
+    border: 1px solid gray;
+    color: white;
+    padding: 8px;
+    margin-top: 5px;
+    width: 90%;
+}
+
+.btnSearch {
+    width: 100%;
+    background-color: rgb(255, 107, 0);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btnSearch:hover {
+    background-color: orange;
+}
+
+
+/* Features Section */
+.features {
+    padding: 50px;
+    background-color: white;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.featuresTable {
+    width: 90%;
+    margin: 20px auto;
+    border-spacing: 20px;
+}
+
+.featureCard {
+    width: 33%;
+    padding: 20px;
+    background-color: rgb(248, 249, 250);
+    border: 1px solid lightgray;
+    text-align: left;
+}
+
+.featureCard h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.featureCard p {
+    font-size: 15px;
+    color: rgb(68, 68, 68);
+}
