@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(248, 249, 250);
+    color: rgb(34, 34, 34);
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    background-color: rgb(17, 24, 39);
+    padding: 20px;
+}
+
+.navTable {
+    width: 100%;
+}
+
+.logoCell {
+    text-align: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-style: italic;
+}
+
+.linksCell {
+    
+    text-align: center;
+}
+
+.linksCell a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.linksCell a:hover,
+.linksCell a.active {
+    color: rgb(255, 107, 0);
+}
+
+.footer {
+    margin-top: auto;
+    background-color: rgb(17, 24, 39);
+    color: lightgray;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+.headerBanner {
+    background-color: rgb(17, 24, 39);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid rgb(55, 65, 81);
+}
+
+.headerBanner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.headerBanner p {
+    color: lightgray;
+    font-size: 16px;
+}
+
+
+.about {
+    width: 900px;
+    margin: 40px auto;
+}
+
+.about h2 {
+    font-size: 26px;
+    color: rgb(17, 24, 39);
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.about a:link,
+.about a:visited {
+    color: rgb(17, 24, 39);
+    font-weight: bold;
+}
+
+.about a:hover {
+    color: rgb(234, 88, 12);
+}
+
+
+.intro {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.introText {
+    width: 55%;
+    padding-right: 35px;
+}
+
+.introPhoto {
+    width: 45%;
+}
+
+.introPhoto img {
+    width: 100%;
+}
+
+.introPhoto figcaption {
+    font-size: 14px;
+    font-style: italic;
+    color: rgb(85, 85, 85);
+}
+
+
+.numbers {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 35px;
+}
+
+.numbers td {
+    width: 25%;
+    border-left: 4px solid rgb(255, 107, 0);
+    padding: 4px 18px;
+    font-size: 15px;
+    color: rgb(68, 68, 68);
+}
+
+.numbers strong {
+    font-size: 30px;
+    color: rgb(17, 24, 39);
+}
+
+.about hr {
+    border: none;
+    border-top: 1px solid rgb(229, 231, 235);
+    margin-bottom: 35px;
+}
+
+
+.steps {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+.steps li {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.about p.requirements {
+    margin-bottom: 40px;
+}
+
+
+.fleet {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 0 0 40px 0;
+}
+
+.fleet caption {
+    text-align: left;
+    font-size: 14px;
+    color: rgb(85, 85, 85);
+    padding-bottom: 8px;
+}
+
+.fleet th {
+    background-color: rgb(17, 24, 39);
+    color: white;
+    text-align: left;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.fleet td {
+    padding: 9px 10px;
+    border-bottom: 1px solid rgb(229, 231, 235);
+    font-size: 15px;
+}
+
+.fleet th.group {
+    background-color: rgb(243, 244, 246);
+    color: rgb(234, 88, 12);
+    border-bottom: 1px solid rgb(229, 231, 235);
+    width: 110px;
+}
+
+.fleet th.group em {
+    font-size: 13px;
+    font-weight: normal;
+    color: rgb(85, 85, 85);
+}
+
+.fleet tr:hover td {
+    background-color: rgb(243, 244, 246);
+}
+
+
+.promises {
+    list-style-type: square;
+    padding-left: 25px;
+    margin-bottom: 40px;
+}
+
+.promises li {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+
+.findUs {
+    background-color: rgb(17, 24, 39);
+    color: lightgray;
+    padding: 30px 35px;
+}
+
+.findUs h2 {
+    color: white;
+}
+
+.findUs p {
+    font-size: 16px;
+}
+
+.findUs a:link,
+.findUs a:visited {
+    color: rgb(255, 107, 0);
+}
+
+.findUsButton {
+    margin-top: 25px;
+}
+
+.btnPrimary {
+    background-color: rgb(255, 107, 0);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btnPrimary:hover {
+    background-color: orange;
+}
+
+.about a.btnPrimary,
+.about a.btnPrimary:hover {
+    color: white;
+}

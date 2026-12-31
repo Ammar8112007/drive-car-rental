@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Ford Mustang GT</title>
+</head>
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="GT">Ford Mustang GT</h1>
+	<p>Muscle car · Loud, fast and unmistakable</p>
+  </header>
+
+  <main>
+
+    <img src="images/car6.jpg" alt="Ford Mustang GT">
+
+    <h2>About this car</h2>
+	<p>The Mustang GT is classic American muscle with a modern edge. Its 5.0L V8 delivers the deep sound the car is famous for, and the long hood and aggressive front end make it instantly recognizable. It is a car built to be heard as much as it is driven.</p>
+    <h2>Specifications</h2>
+    <ul>
+        <li>5.0L V8</li>
+        <li>Rear wheel drive</li>
+        <li>2 doors</li>
+        
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Ford Mustang GT">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="black" name="color" value="black" checked>
+        <label for="black">Black</label>
+        <input type="radio" id="white" name="color" value="white">
+        <label for="white">White</label>
+        <input type="radio" id="red" name="color" value="red">
+        <label for="red">Red</label>
+        <input type="radio" id="blue" name="color" value="blue">
+        <label for="blue">Blue</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard wheels</option>
+          <option value="sport">Sport wheels</option>
+          <option value="forged">Forged wheels</option>
+        </select>
+
+        <p>Modifications (choose any):</p>
+        <input type="checkbox" id="spoiler" name="mods" value="spoiler">
+        <label for="spoiler">Rear spoiler</label><br>
+        <input type="checkbox" id="exhaust" name="mods" value="exhaust">
+        <label for="exhaust">Sport exhaust</label><br>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="suspension" name="mods" value="suspension">
+        <label for="suspension">Lowered suspension</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optinal):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+</html>

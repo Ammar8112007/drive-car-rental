@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRIVE | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <nav>
+            <table class="navTable">
+                <tr>
+                    <td class="logoCell"><strong class="logo"><a href="../HomePage/HomePage.html"
+                                style="color: white; text-decoration: none;">Drive</a></strong></td>
+                    <td class="linksCell">
+                        <a href="../HomePage/HomePage.html">Home</a>
+                        <a href="../Services/carsPage.html">Services &amp; Support</a>
+                        <a href="../Rental Calculator/RentalCalculator.html">Rental Calculator</a>
+                        <a href="../Resource Hub/ResourceHub.html">Resource Hub</a>
+                        <a href="../Success Stories/SuccessStories.html">Success Stories</a>
+                        <a href="../About Us/AboutUs.html">About Us</a>
+                        <a href="Contact.html" class="active">Contact</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+    </div>
+
+    <div class="headerBanner">
+        <h1>Contact Us</h1>
+        <p>Questions about a booking or a car? Our team is here to help, 24/7</p>
+    </div>
+
+    <div class="container">
+
+        <!-- Contact info -->
+        <table class="contactTable">
+            <tr>
+                <td class="contactCell">
+                    <h3>Call Us</h3>
+                    <p><a href="+962 79 000 0000" class="contactLink">+962 79 000 0000</a><br>Available 24/7</p>
+                </td>
+                <td class="contactCell">
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:support@drive-rental.jo" class="contactLink">support@drive-rental.jo</a><br>Reply
+                        within 24 hours</p>
+                </td>
+                <td class="contactCell">
+                    <h3>Visit Us</h3>
+                    <p>Queen Alia Airport, Arrivals Hall<br>Amman, Jordan</p>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Contact form -->
+        <div class="card formCard">
+            <h2>Send Us a Message</h2>
+            <form action="thanks.html" method="get">
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" class="formInput" placeholder="e.g. Ahmad Ali" required><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" class="formInput" placeholder="you@example.com"
+                    required><br>
+
+                <label for="phone">Phone (Optional):</label><br>
+                <input type="tel" id="phone" name="phone" class="formInput" placeholder="07X XXX XXXX"><br>
+
+                <label for="subject">Subject:</label><br>
+                <select id="subject" name="subject" class="formInput" required>
+                    <option value="" selected>-- Choose a subject --</option>
+                    <option value="booking">New Booking</option>
+                    <option value="change">Change or Cancel a Booking</option>
+                    <option value="support">Roadside Support</option>
+                    <option value="other">Other</option>
+                </select><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" class="formInput" placeholder="How can we help you?"
+                    required></textarea><br>
+
+                <input type="submit" value="Send Message" class="btnSubmit">
+                <input type="reset" value="Clear" class="btnReset">
+            </form>
+        </div>
+
+        <!-- Working hours -->
+        <h2 class="sectionTitle">Office Hours</h2>
+
+        <table class="hoursTable">
+            <tr>
+                <th>Day</th>
+                <th>Hours</th>
+            </tr>
+            <tr>
+                <td>Sunday &ndash; Thursday</td>
+                <td>8:00 AM &ndash; 10:00 PM</td>
+            </tr>
+            <tr>
+                <td>Friday &ndash; Saturday</td>
+                <td>10:00 AM &ndash; 8:00 PM</td>
+            </tr>
+            <tr>
+                <td>Phone Support</td>
+                <td>24 hours, 7 days a week</td>
+            </tr>
+        </table>
+
+        <div class="cta">
+            <h2>Need a car right now?</h2>
+            <a href="../Services/carsPage.html" class="btnPrimary">Browse Cars</a>
+        </div>
+
+    </div>

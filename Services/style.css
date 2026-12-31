@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.carsHeader {
+    background-color: rgb(17, 24, 39);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid rgb(55, 65, 81);
+}
+
+/* الحاوية الخارجية */
+.container {
+    width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* تنسيق البطاقة (Card) */
+.card {
+    background-color: white;
+    border: 1px solid rgb(229, 231, 235);
+    padding: 25px 30px;
+    margin-bottom: 25px;
+}
+
+/* تنسيق صندوق الشكر ومحتوياته */
+.thanksBox {
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.thanksBox h2 {
+    color: rgb(234, 88, 12);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.thanksBox p {
+    margin-bottom: 30px;
+}
+
+/* تنسيق زر العودة للرئيسية */
+.btnPrimary {
+    background-color: rgb(255, 107, 0);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btnPrimary:hover {
+    background-color: orange;
+}
+
+.carsHeader h1 {
+    margin: 0 0 10px 0;
+    font-size: 36px;
+}
+
+.carsHeader p {
+    margin: 0;
+    color: lightgray;
+    font-size: 16px;
+}
+
+.intro {
+    color: lightgray;
+    font-size: 16px;
+}
+
+/* التعديل هون لعرض السيارات بالعرض (grid) */
+.carsContainer {
+    max-width: 1200px;
+    width: 95%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+.carItem {
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+.carItem:hover {
+    background-color: rgb(248, 249, 250);
+}
+
+.carItem a {
+    text-decoration: none;
+    color: rgb(17, 24, 39);
+    display: block;
+}
+
+.carItem h2 {
+    margin-bottom: 15px;
+    color: rgb(17, 24, 39);
+    font-size: 22px;
+}
+
+.carItem img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
+    display: block;
+}
+
+.carItem p {
+    margin-top: 12px;
+    color: gray;
+    line-height: 1.4;
+}
+
+hr {
+    display: none;
+}
+
+/* car details and form pages (car1.html - car12.html) */
+header {
+    background-color: rgb(17, 24, 39);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header a {
+    color: orange;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    width: 750px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border: 1px solid lightgray;
+}
+
+main img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+main h2 {
+    margin: 15px 0 10px 0;
+    color: rgb(17, 24, 39);
+}
+
+main ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    background-color: rgb(248, 249, 250);
+    border: 1px solid lightgray;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: rgb(17, 24, 39);
+    padding: 0 8px;
+}
+
+form p {
+    margin: 12px 0 6px 0;
+    font-weight: bold;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: darkorange;
+}
+
+.footer {
+    background-color: rgb(17, 24, 39);
+    color: lightgray;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+.navbar {
+    background-color: rgb(17, 24, 39);
+    padding: 20px;
+}
+
+.navTable {
+    width: 100%;
+}
+
+.logoCell {
+    text-align: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-style: italic;
+}
+
+.linksCell {
+    text-align: center;
+}
+
+.linksCell a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.linksCell a:hover,
+.linksCell a.active {
+    color: rgb(255, 107, 0);
+}
+
+#BackButton:hover {
+    color: rgb(255, 107, 0);
+}

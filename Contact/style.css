@@ -1,0 +1,321 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: rgb(248, 249, 250);
+    color: rgb(34, 34, 34);
+    font-family: Arial, sans-serif;
+}
+
+/* Header & Menu */
+
+.navbar {
+    background-color: rgb(17, 24, 39);
+    padding: 20px;
+}
+
+.navTable {
+    width: 100%;
+}
+
+.logoCell {
+    text-align: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-style: italic;
+}
+
+.linksCell {
+    text-align: center;
+}
+
+.linksCell a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.linksCell a:hover,
+.linksCell a.active {
+    color: rgb(255, 107, 0);
+}
+
+/* Banner */
+.headerBanner {
+    background-color: rgb(17, 24, 39);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid rgb(55, 65, 81);
+}
+
+.headerBanner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.headerBanner p {
+    color: lightgray;
+    font-size: 16px;
+}
+
+/* Content */
+.container {
+    width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.sectionTitle {
+    text-align: center;
+    font-size: 28px;
+    margin: 40px 0 20px 0;
+}
+
+/* Statistics */
+.statsTable {
+    width: 100%;
+    border-spacing: 15px;
+}
+
+.statCell {
+    width: 25%;
+    background-color: rgb(17, 24, 39);
+    color: lightgray;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+}
+
+.statNumber {
+    color: rgb(255, 107, 0);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Story cards & Form card */
+.card {
+    background-color: white;
+    border: 1px solid rgb(229, 231, 235);
+    padding: 25px 30px;
+    margin-bottom: 25px;
+}
+
+.card h3 {
+    color: rgb(234, 88, 12);
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.meta {
+    color: rgb(102, 102, 102);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.meta a {
+    color: rgb(234, 88, 12);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.meta a:hover {
+    text-decoration: underline;
+}
+
+.quote {
+    font-style: italic;
+    border-left: 4px solid rgb(255, 107, 0);
+    padding-left: 15px;
+}
+
+.stars {
+    color: rgb(255, 107, 0);
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* Reasons table */
+.reasonsTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.reasonsTable th {
+    background-color: rgb(17, 24, 39);
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.reasonsTable td {
+    border: 1px solid rgb(229, 231, 235);
+    padding: 12px;
+}
+
+.reasonsTable tr:hover td {
+    background-color: rgb(243, 244, 246);
+}
+
+/* Form */
+.formCard {
+    margin-top: 40px;
+}
+
+.formCard h2 {
+    color: rgb(234, 88, 12);
+    margin-bottom: 15px;
+}
+
+.formCard label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.formInput {
+    width: 98%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid gray;
+}
+
+.btnSubmit {
+    background-color: rgb(255, 107, 0);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btnSubmit:hover {
+    background-color: orange;
+}
+
+.btnReset {
+    background-color: white;
+    color: rgb(17, 24, 39);
+    border: 1px solid gray;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.btnReset:hover {
+    background-color: rgb(243, 244, 246);
+}
+
+/* Call to action */
+.cta {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.cta h2 {
+    margin-bottom: 15px;
+}
+
+.btnPrimary {
+    background-color: rgb(255, 107, 0);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btnPrimary:hover {
+    background-color: orange;
+}
+
+/* Contact page */
+.contactTable {
+    width: 100%;
+    border-spacing: 15px;
+}
+
+.contactCell {
+    width: 33%;
+    background-color: white;
+    border: 1px solid rgb(229, 231, 235);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.contactCell h3 {
+    color: rgb(234, 88, 12);
+    margin-bottom: 8px;
+}
+
+.contactCell p {
+    color: rgb(68, 68, 68);
+    font-size: 15px;
+}
+
+.hoursTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.hoursTable th {
+    background-color: rgb(17, 24, 39);
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.hoursTable td {
+    border: 1px solid rgb(229, 231, 235);
+    padding: 12px;
+}
+
+.hoursTable tr:hover td {
+    background-color: rgb(243, 244, 246);
+}
+
+.thanksBox {
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.thanksBox h2 {
+    color: rgb(234, 88, 12);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.thanksBox p {
+    margin-bottom: 30px;
+}
+
+.contactLink {
+    color: rgb(17, 24, 39);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contactLink:hover {
+    color: rgb(255, 107, 0);
+}
+
+/* Footer */
+.footer {
+    background-color: rgb(17, 24, 39);
+    color: lightgray;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}

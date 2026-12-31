@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Hyundai Tucson</title>
+</head>
+
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="Tucson">Hyundai Tucson</h1>
+    <p>Compact SUV · Versatile all-wheel drive, modern comfort for every road</p>
+  </header>
+
+  <main>
+
+    <img src="images/car10.jpeg" alt="Hyundai Tucson">
+
+    <h2>About this car</h2>
+    <p>The Hyundai Tucson is a modern compact SUV designed for versatility and comfort. With elevated ground clearance,
+      all wheel drive capability, and generous cargo space, it handles both daily city errands and weekend road trips
+      with confidence and ease.</p>
+
+    <h2>Specifications</h2>
+    <ul>
+      <li>2.0L 4 cylinder</li>
+      <li>All wheel drive</li>
+      <li>4 doors</li>
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Hyundai Tucson">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="silver" name="color" value="silver" checked>
+        <label for="silver">Silver</label>
+        <input type="radio" id="white" name="color" value="white">
+        <label for="white">White</label>
+        <input type="radio" id="black" name="color" value="black">
+        <label for="black">Black</label>
+        <input type="radio" id="green" name="color" value="green">
+        <label for="green">Amazon Gray</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard alloy wheels (17-inch)</option>
+          <option value="sport">N-Line alloy wheels (19-inch)</option>
+          <option value="allterrain">All-terrain SUV wheels</option>
+        </select>
+
+        <p>Add-ons (choose any):</p>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="gps" name="mods" value="gps">
+        <label for="gps">Built-in GPS navigation</label><br>
+        <input type="checkbox" id="childseat" name="mods" value="childseat">
+        <label for="childseat">Child safety seat</label><br>
+        <input type="checkbox" id="roofrack" name="mods" value="roofrack">
+        <label for="roofrack">Roof cargo rack</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optional):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+
+</html>

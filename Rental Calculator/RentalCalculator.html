@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRIVE | Rental Calculator</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <nav>
+            <table class="nav-table">
+                <tr>
+                    <td class="logo-cell"><strong class="logo"><a href="../HomePage/HomePage.html"
+                                style="color: white; text-decoration: none;">Drive</a></strong></td>
+                    <td class="links-cell">
+                        <a href="../HomePage/HomePage.html">Home</a>
+                        <a href="../Services/carsPage.html">Services &amp; Support</a>
+                        <a href="RentalCalculator.html" class="active">Rental Calculator</a>
+                        <a href="../Resource Hub/ResourceHub.html">Resource Hub</a>
+                        <a href="../Success Stories/SuccessStories.html">Success Stories</a>
+                        <a href="../About Us/AboutUs.html">About Us</a>
+                        <a href="../Contact/Contact.html">Contact</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+    </div>
+
+    <div class="calc-container">
+        <h2>Car Rental Calculator</h2>
+        <form id="rentalForm">
+            <!-- Customer Name -->
+            <div class="form-group">
+                <label for="customerName">Customer Name:</label>
+                <input type="text" id="customerName" placeholder="Enter your full name">
+                <span id="nameError" class="error"></span>
+            </div>
+
+            <!-- Number of Days -->
+            <div class="form-group">
+                <label for="days">Number of Days:</label>
+                <input type="number" id="days" placeholder="e.g. 3">
+                <span id="daysError" class="error"></span>
+            </div>
+
+            <!-- Car Type (Select Menu) -->
+            <div class="form-group">
+                <label for="carType">Select Car Category:</label>
+                <select id="carType">
+                    <option value="">-- Choose a car --</option>
+                    <option value="25">Economy (25 JD / day)</option>
+                    <option value="50">SUV (50 JD / day)</option>
+                    <option value="100">Luxury (100 JD / day)</option>
+                </select>
+                <span id="carError" class="error"></span>
+            </div>
+
+            <!-- Insurance (Radio Buttons) -->
+            <div class="form-group">
+                <label>Insurance Plan:</label>
+                <div class="options-group">
+                    <label><input type="radio" name="insurance" value="0"> Basic (Free)</label>
+                    <label><input type="radio" name="insurance" value="10"> Full Coverage (+10 JD / day)</label>
+                </div>
+                <span id="insuranceError" class="error"></span>
+            </div>
+
+            <!-- Extras (Checkboxes) -->
+            <div class="form-group">
+                <label>Optional Extras:</label>
+                <div class="options-group">
+                    <label><input type="checkbox" name="extras" value="5" data-label="GPS"> GPS (+5 JD)</label>
+                    <label><input type="checkbox" name="extras" value="5" data-label="Child Seat"> Child Seat (+5 JD)</label>
+                    <label><input type="checkbox" name="extras" value="15" data-label="Additional Driver"> Additional Driver (+15 JD)</label>
+                </div>
+            </div>
+
+            <!-- Submit / Calculate Button -->
+            <button type="button" class="calc-btn" onclick="calculateRental()">Calculate Rental</button>
+
+            <!-- Report Textarea -->
+            <div class="form-group" style="margin-top: 20px;">
+                <label for="report">Rental Summary Report:</label>
+                <textarea id="report" rows="6" readonly placeholder="Your rental summary will appear here..."></textarea>
+            </div>
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 DRIVE Car Rental. All Rights Reserved.</p>
+    </div>
+
+    <script>
+        function calculateRental() {
+            // 1. Reset error messages and report
+            document.getElementById("nameError").innerHTML = "";
+            document.getElementById("daysError").innerHTML = "";
+            document.getElementById("carError").innerHTML = "";
+            document.getElementById("insuranceError").innerHTML = "";
+            document.getElementById("report").value = "";
+
+            let isValid = true;
+
+            // 2. Get values
+            let name = document.getElementById("customerName").value.trim();
+            let days = parseInt(document.getElementById("days").value);
+            let carSelect = document.getElementById("carType");
+            let carPrice = carSelect.value;
+
+            // 3. Validate Name
+            if (name === "") {
+                document.getElementById("nameError").innerHTML = "Please enter your name.";
+                isValid = false;
+            }
+
+            // 4. Validate Days
+            if (isNaN(days) || days <= 0) {
+                document.getElementById("daysError").innerHTML = "Please enter a valid number of days (greater than 0).";
+                isValid = false;
+            }
+
+            // 5. Validate Car Category
+            if (carPrice === "") {
+                document.getElementById("carError").innerHTML = "Please select a car category.";
+                isValid = false;
+            }
+
+            // 6. Validate Insurance (Radio)
+            let insuranceRadios = document.getElementsByName("insurance");
+            let insuranceRate = 0;
+            let insuranceSelected = false;
+
+            for (let i = 0; i < insuranceRadios.length; i++) {
+                if (insuranceRadios[i].checked) {
+                    insuranceRate = Number(insuranceRadios[i].value);
+                    insuranceSelected = true;
+                    break;
+                }
+            }
+
+            if (!insuranceSelected) {
+                document.getElementById("insuranceError").innerHTML = "Please select an insurance plan.";
+                isValid = false;
+            }
+
+            // 7. Calculate & Display Report if valid
+            if (isValid) {
+                let carRate = Number(carPrice);
+                let carLabel = carSelect.options[carSelect.selectedIndex].text;
+
+                // Extras (Checkboxes)
+                let extraBoxes = document.getElementsByName("extras");
+                let extrasTotal = 0;
+                let extrasList = [];
+
+                for (let i = 0; i < extraBoxes.length; i++) {
+                    if (extraBoxes[i].checked) {
+                        extrasTotal += Number(extraBoxes[i].value);
+                        extrasList.push(extraBoxes[i].getAttribute("data-label"));
+                    }
+                }
+
+                let baseCost = carRate * days;
+                let insuranceCost = insuranceRate * days;
+                let totalCost = baseCost + insuranceCost + extrasTotal;
+
+                let reportText =
+                    "Customer Name: " + name + "\n" +
+                    "Car Category: " + carLabel + "\n" +
+                    "Rental Duration: " + days + " day(s)\n" +
+                    "Insurance Cost: " + insuranceCost + " JD\n" +
+                    "Extras: " + (extrasList.length > 0 ? extrasList.join(", ") : "None") + " (" + extrasTotal + " JD)\n" +
+                    "------------------------------\n" +
+                    "Total Estimated Cost: " + totalCost + " JD";
+
+                document.getElementById("report").value = reportText;
+            }
+        }
+    </script>
+</body>
+
+</html>

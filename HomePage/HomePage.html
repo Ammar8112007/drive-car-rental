@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DRIVE | Home</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .highlight-text {
+            color: #ff6b00;
+        }
+
+        .section-subtitle {
+            color: #666666;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .footer {
+            background-color: #111827;
+            color: lightgray;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <nav>
+            <table class="navTable">
+                <tr>
+                    <td class="LogoCell"><strong class="logo"><a href="HomePage.html"
+                                style="color: white; text-decoration: none;">Drive</a></strong></td>
+                    <td class="linksCell">
+                        <a href="HomePage.html" class="active">Home</a>
+                        <a href="../Services/carsPage.html">Services &amp; Support</a>
+                        <a href="../Rental Calculator/RentalCalculator.html">Rental Calculator</a>
+                        <a href="../Resource Hub/ResourceHub.html">Resource Hub</a>
+                        <a href="../Success Stories/SuccessStories.html">Success Stories</a>
+                        <a href="../About Us/AboutUs.html">About Us</a>
+                        <a href="../Contact/Contact.html">Contact</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+    </div>
+
+    <div class="heroContent">
+        <h1>Rent Your <strong class="highlight-text">Ideal Car</strong><br> Today</h1>
+        <p>Choose from a wide range of modern, economic, and luxury vehicles at the best rates.</p>
+
+        <div style="margin-top: 25px; margin-bottom: 30px;">
+            <a href="../Services/carsPage.html" class="btnPrimary">Browse Cars</a>
+        </div>
+
+        <form action="../Services/carsPage.html" method="get" class="searchBox">
+            <div class="inputGroup">
+                <label for="location">Pick up Location:</label><br>
+                <input type="text" name="location" placeholder="Amman, Queen Alia Airport..." class="fullInput"
+                    id="location" required>
+            </div>
+
+            <table class="dateTable">
+                <tr>
+                    <td class="dateCellLeft">
+                        <label for="pickup_date">Pick up Date:</label> <br>
+                        <input type="date" name="pickup_date" class="dateInput" id="pickup_date" required>
+                    </td>
+                    <td class="dateCellRight">
+                        <label for="return_date">Return Date:</label><br>
+                        <input type="date" name="return_date" class="dateInput" id="return_date" required>
+                    </td>
+                </tr>
+            </table>
+            <input type="submit" value="Search Now" class="btnSearch">
+        </form>
+    </div>
+
+    <div class="features">
+        <h2>Why Choose Us?</h2>
+        <p class="section-subtitle">Experience hassle free car rentals tailored to your journey.</p>
+
+        <table class="featuresTable">
+            <tr>
+                <td class="featureCard">
+                    <h3>🎧 24/7 Support</h3>
+                    <p>Round the clock roadside assistance and customer support wherever you drive.</p>
+                </td>
+                <td class="featureCard">
+                    <h3>🏷️ Best Prices</h3>
+                    <p>Transparent pricing with no hidden fees and competitive daily or weekly rates.</p>
+                </td>
+                <td class="featureCard">
+                    <h3>🕒 Free Cancellation</h3>
+                    <p>Flexible booking policies allowing free cancellation up to 24 hours before pick up.</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 DRIVE Car Rental. All Rights Reserved.</p>
+    </div>
+
+</body>
+
+</html>

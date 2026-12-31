@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Kia K5</title>
+</head>
+
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="K5">Kia K5</h1>
+    <p>Comfort sedan · Bold fastback styling, turbocharged responsiveness</p>
+  </header>
+
+  <main>
+
+    <img src="images/car9.jpeg" alt="Kia K5">
+
+    <h2>About this car</h2>
+    <p>The Kia K5 stands out with its aggressive fastback silhouette, signature LED lighting, and driver focused
+      cockpit. Powered by a responsive 1.6L turbocharged engine, it balances sporty handling with everyday ride comfort,
+      making it a top choice for drivers who want style and practicality in one package.</p>
+
+    <h2>Specifications</h2>
+    <ul>
+      <li>1.6L turbo 4 cylinder</li>
+      <li>Front wheel drive</li>
+      <li>4 doors</li>
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Kia K5">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="white" name="color" value="white" checked>
+        <label for="white">White</label>
+        <input type="radio" id="black" name="color" value="black">
+        <label for="black">Black</label>
+        <input type="radio" id="gray" name="color" value="gray">
+        <label for="gray">Wolf Gray</label>
+        <input type="radio" id="blue" name="color" value="blue">
+        <label for="blue">Sapphire Blue</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard alloy wheels (16-inch)</option>
+          <option value="sport">Sport gloss-black wheels (18-inch)</option>
+          <option value="gt">GT-Line machined wheels (19-inch)</option>
+        </select>
+
+        <p>Add-ons (choose any):</p>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="gps" name="mods" value="gps">
+        <label for="gps">Built-in GPS navigation</label><br>
+        <input type="checkbox" id="wireless" name="mods" value="wireless">
+        <label for="wireless">Wireless phone charger</label><br>
+        <input type="checkbox" id="dashcam" name="mods" value="dashcam">
+        <label for="dashcam">Front &amp; rear dashcam</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optional):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Hyundai Sonata</title>
+</head>
+
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="Sonata">Hyundai Sonata</h1>
+    <p>Midsize sedan · Sleek design, spacious cabin, effortless highway cruising</p>
+  </header>
+
+  <main>
+
+    <img src="images/car8.jpg" alt="Hyundai Sonata">
+
+    <h2>About this car</h2>
+    <p>The Hyundai Sonata combines modern styling with a roomy, comfortable interior built for both city commutes and
+      long highway journeys. Its smooth 2.5L engine, advanced driver assistance tech, and generous legroom make it a
+      standout midsize sedan for business trips or family travel.</p>
+
+    <h2>Specifications</h2>
+    <ul>
+      <li>2.5L 4 cylinder</li>
+      <li>Front wheel drive</li>
+      <li>4 doors</li>
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Hyundai Sonata">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="silver" name="color" value="silver" checked>
+        <label for="silver">Silver</label>
+        <input type="radio" id="black" name="color" value="black">
+        <label for="black">Black</label>
+        <input type="radio" id="white" name="color" value="white">
+        <label for="white">White</label>
+        <input type="radio" id="navy" name="color" value="navy">
+        <label for="navy">Navy Blue</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard alloy wheels (17-inch)</option>
+          <option value="sport">Sport alloy wheels (18-inch)</option>
+          <option value="premium">Premium machined wheels (19-inch)</option>
+        </select>
+
+        <p>Add-ons (choose any):</p>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="gps" name="mods" value="gps">
+        <label for="gps">Built-in GPS navigation</label><br>
+        <input type="checkbox" id="childseat" name="mods" value="childseat">
+        <label for="childseat">Child safety seat</label><br>
+        <input type="checkbox" id="sunroof" name="mods" value="sunroof">
+        <label for="sunroof">Panoramic sunroof package</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optional):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+
+</html>

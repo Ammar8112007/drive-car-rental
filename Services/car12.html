@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Kia Sorento</title>
+</head>
+
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="Sorento">Kia Sorento</h1>
+    <p>7 Seater SUV · Three-row spaciousness, turbocharged power for the whole family</p>
+  </header>
+
+  <main>
+
+    <img src="images/car12.jpeg" alt="Kia Sorento">
+
+    <h2>About this car</h2>
+    <p>The Kia Sorento is a versatile three row SUV built to accommodate up to seven passengers without sacrificing
+      style or performance. With its punchy 2.5L turbocharged engine, intelligent all wheel drive, and flexible seating
+      configurations, it is the ultimate companion for large families and extended road trips.</p>
+
+    <h2>Specifications</h2>
+    <ul>
+      <li>2.5L turbo 4 cylinder</li>
+      <li>All wheel drive</li>
+      <li>4 doors (7 seater)</li>
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Kia Sorento">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="gray" name="color" value="gray" checked>
+        <label for="gray">Gravity Gray</label>
+        <input type="radio" id="white" name="color" value="white">
+        <label for="white">Snow White</label>
+        <input type="radio" id="black" name="color" value="black">
+        <label for="black">Aurora Black</label>
+        <input type="radio" id="blue" name="color" value="blue">
+        <label for="blue">Pacific Blue</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard alloy wheels (18-inch)</option>
+          <option value="sport">X-Line gloss-black wheels (20-inch)</option>
+          <option value="prestige">Prestige machined wheels (20-inch)</option>
+        </select>
+
+        <p>Add-ons (choose any):</p>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="gps" name="mods" value="gps">
+        <label for="gps">Built-in GPS navigation</label><br>
+        <input type="checkbox" id="childseat" name="mods" value="childseat">
+        <label for="childseat">Child safety seat</label><br>
+        <input type="checkbox" id="roofrack" name="mods" value="roofrack">
+        <label for="roofrack">Roof crossbars &amp; cargo box</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optional):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+
+</html>

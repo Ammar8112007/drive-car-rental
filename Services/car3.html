@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Audi RS5</title>
+</head>
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="RS5">Audi RS5</h1>
+    <p>Performance car · Quattro grip, serious speed</p>
+
+  </header>
+
+  <main>
+
+    <img src="images/car3.jpg" alt="Audi RS5">
+
+    <h2>About this car</h2>
+	<p>The RS5 combines a twin-turbo V6 with Audi's quattro all wheel drive, so it puts its power down confidently in almost any weather. Its wide stance, large grille and sporty wheels give it an aggressive look, and the cabin stays comfortable and practical enough for everyday use.</p>
+    <h2>Specifications</h2>
+    <ul>
+        <li>2.9L twin turbo V6</li>
+        <li>Quattro all wheel drive</li>
+        <li>4 doors</li>
+        
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Audi RS5">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="black" name="color" value="black" checked>
+        <label for="black">Black</label>
+        <input type="radio" id="white" name="color" value="white">
+        <label for="white">White</label>
+        <input type="radio" id="red" name="color" value="red">
+        <label for="red">Red</label>
+        <input type="radio" id="blue" name="color" value="blue">
+        <label for="blue">Blue</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard wheels</option>
+          <option value="sport">Sport wheels</option>
+          <option value="forged">Forged wheels</option>
+        </select>
+
+        <p>Modifications (choose any):</p>
+        <input type="checkbox" id="spoiler" name="mods" value="spoiler">
+        <label for="spoiler">Rear spoiler</label><br>
+        <input type="checkbox" id="exhaust" name="mods" value="exhaust">
+        <label for="exhaust">Sport exhaust</label><br>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="suspension" name="mods" value="suspension">
+        <label for="suspension">Lowered suspension</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optinal):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+</html>

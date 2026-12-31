@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Toyota RAV4</title>
+</head>
+
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="RAV4">Toyota RAV4</h1>
+    <p>Family SUV · Hybrid efficiency, rugged all wheel drive capability</p>
+  </header>
+
+  <main>
+
+    <img src="images/car11.jpg" alt="Toyota RAV4">
+
+    <h2>About this car</h2>
+    <p>The Toyota RAV4 is a dependable family SUV engineered for both city comfort and outdoor adventures. Featuring a
+      fuel saving 2.5L hybrid system, confident all wheel drive, and a spacious cargo area, it is built to handle family
+      road trips, luggage, and changing road conditions effortlessly.</p>
+
+    <h2>Specifications</h2>
+    <ul>
+      <li>2.5L Hybrid 4 cylinder</li>
+      <li>All wheel drive</li>
+      <li>4 doors</li>
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Toyota RAV4">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="white" name="color" value="white" checked>
+        <label for="white">White</label>
+        <input type="radio" id="silver" name="color" value="silver">
+        <label for="silver">Silver</label>
+        <input type="radio" id="black" name="color" value="black">
+        <label for="black">Black</label>
+        <input type="radio" id="blue" name="color" value="blue">
+        <label for="blue">Cavalry Blue</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard alloy wheels (17-inch)</option>
+          <option value="sport">XSE black-painted alloy wheels (18-inch)</option>
+          <option value="offroad">TRD off-road matte wheels</option>
+        </select>
+
+        <p>Add-ons (choose any):</p>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="gps" name="mods" value="gps">
+        <label for="gps">Built-in GPS navigation</label><br>
+        <input type="checkbox" id="childseat" name="mods" value="childseat">
+        <label for="childseat">Child safety seat</label><br>
+        <input type="checkbox" id="roofrack" name="mods" value="roofrack">
+        <label for="roofrack">Roof crossbars &amp; cargo box</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optional):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+
+</html>

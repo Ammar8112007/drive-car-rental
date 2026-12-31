@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Toyota GR Supra</title>
+</head>
+<body>
+
+  <header>
+    <p style="text-decoration: none;"><a href="carsPage.html" id="BackButton">Back to all cars</a></p>
+    <h1 id="GR">Toyota GR Supra</h1>
+	<p>Sports coupe · Pure driving fun</p>
+  </header>
+
+  <main>
+
+    <img src="images/car4.jpg" alt="Toyota GR Supra">
+
+    <h2>About this car</h2>
+	<p>The GR Supra is a sports car built around the joy of driving. A turbocharged inline-6, rear wheel drive and a low, compact two seat cabin give it a sharp, connected feel. It also carries the name of one of the most famous Japanese sports cars of all time.</p>
+    <h2>Specifications</h2>
+    <ul>
+        <li>3.0L turbo inline-6</li>
+        <li>Rear wheel drive</li>
+        <li>2 doors</li>
+        
+    </ul>
+
+    <!-- Options + contact form. For now it sends to thanks.html -->
+    <form action="thanks.html" method="get">
+
+      <input type="hidden" name="car" value="Toyota GR Supra">
+
+      <fieldset>
+        <legend>Choose your options</legend>
+
+        <p>Color:</p>
+        <input type="radio" id="black" name="color" value="black" checked>
+        <label for="black">Black</label>
+        <input type="radio" id="white" name="color" value="white">
+        <label for="white">White</label>
+        <input type="radio" id="red" name="color" value="red">
+        <label for="red">Red</label>
+        <input type="radio" id="blue" name="color" value="blue">
+        <label for="blue">Blue</label>
+
+        <p>Wheels:</p>
+        <select name="wheels">
+          <option value="standard" selected>Standard wheels</option>
+          <option value="sport">Sport wheels</option>
+          <option value="forged">Forged wheels</option>
+        </select>
+
+        <p>Modifications (choose any):</p>
+        <input type="checkbox" id="spoiler" name="mods" value="spoiler">
+        <label for="spoiler">Rear spoiler</label><br>
+        <input type="checkbox" id="exhaust" name="mods" value="exhaust">
+        <label for="exhaust">Sport exhaust</label><br>
+        <input type="checkbox" id="tint" name="mods" value="tint">
+        <label for="tint">Window tint</label><br>
+        <input type="checkbox" id="suspension" name="mods" value="suspension">
+        <label for="suspension">Lowered suspension</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your information</legend>
+
+        <label for="fullname">Full name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email" required><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" required><br>
+
+        <label for="visit">Preferred date:</label><br>
+        <input type="date" id="visit" name="visit" required><br>
+
+        <label for="message">Message (Optinal):</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send">
+      <input type="reset" value="Reset">
+
+    </form>
+
+  </main>
+
+</body>
+</html>
